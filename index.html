@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale = 1.0">
+    <title>スプラ3 マップ攻略メモ</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <div id="app-container">
+      <div id="main-area">
+        <div id="selector-bar">
+          <label>マップ:
+            <select id="map-select">
+              <option value="amabi">海女美術大学</option>
+              <option value="ohyou">オヒョウ海運</option>
+              <option value="kajiki">カジキ空港</option>
+              <option value="kinme">キンメダイ美術館</option>
+              <option value="kusaya">クサヤ温泉</option>
+              <option value="konbu">コンブトラック</option>
+              <option value="gonzui">ゴンズイ地区</option>
+              <option value="zatou">ザトウマーケット</option>
+              <option value="sumesi">スメーシーワールド</option>
+              <option value="takaasi">タカアシ経済特区</option>
+              <option value="tarapo">タラポートショッピングパーク</option>
+              <option value="tyouzame">チョウザメ造船</option>
+              <option value="namerou">ナメロウ金属</option>
+              <option value="nanpura">ナンプラー遺跡</option>
+              <option value="negitoro">ネギトロ鉱山</option>
+              <option value="baigai">バイガイ亭</option>
+              <option value="masaba">マサバ海峡大橋</option>
+              <option value="mategai">マテガイ放水路</option>
+              <option value="mahimahi">マヒマヒリゾート＆スパ</option>
+              <option value="manta">マンタマリア号</option>
+              <option value="yagara">ヤガラ市場</option>
+              <option value="yunohana">ユノハナ渓谷</option>
+              <option value="ryuuguu">リュウグウターミナル</option>
+            </select>
+          </label>
+
+          <label>ルール:
+            <select id="rule-select">
+              <option value="nb">ナワバリ</option>
+              <option value="ar">エリア</option>
+              <option value="hk">ホコ</option>
+              <option value="ya">ヤグラ</option>
+              <option value="as">アサリ</option>
+
+            </select>
+          </label>
+
+          <label>モード:
+            <select id="mode-select">
+              <option value="pin"><span id="mode-indicator">ピン配置</span></option>
+            </select>
+          </label>
+        </div>
+
+        <div id="canvas-container">
+          <canvas id="bg-canvas"></canvas>
+          <canvas id="pin-canvas"></canvas>
+        </div>
+      </div>
+      
+      <div id="side-panel">
+        <h2>メモ編集</h2>
+        <div id="editor-form">
+          <input type="hidden" id="target-pin-id">
+          <p>座標: x=<span id="coord-x">-</span> 座標: y=<span id="coord-y">-</span></p>
+          
+          <label for="memo-title">タイトル</label>
+          <input type="text" id="memo-title" placeholder="例: 初動カニポジ">
+
+          <label for="memo-desc">詳細メモ</label>
+          <textarea id="memo-desc" placeholder="ここに具体的な動きや注意点を記入..." disabled></textarea>
+
+          <button id="save-btn" disabled>メモを保存</button>
+          <button id="delete-btn" style="background-color: #aa3333;"  disabled>ピンを削除</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
